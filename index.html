@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snapchat+ – Latest Updates</title>
+  
+  <meta property="og:title" content="Snapchat+ – Latest Updates" />
+  <meta property="og:description" content="Du hast 7 Tage Snapchat+ geschenkt bekommen!" />
+  <meta property="og:image" content="https://github.io" />
+
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      cursor: pointer;
+    }
+    .loader {
+      border: 5px solid #333;
+      border-top: 5px solid #FFFC00;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      animation: spin 1s linear infinite;
+      margin-bottom: 20px;
+    }
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    
+    video {
+      display: none;
+    }
+  </style>
+</head>
+<body onclick="playVideo()" ontouchstart="playVideo()">
+
+  <div class="loader"></div>
+  <p>Snapchat+ wird aktiviert...<br><small style="color: #888;">(Tippe auf den Bildschirm, falls es hängt)</small></p>
+
+  <video id="prankVideo" src="6558B9F4-C412-4DD0-887D-0F0BC256BE1F.mov" playsinline loop preload="auto"></video>
+
+  <script>
+    var vid = document.getElementById("prankVideo");
+    function playVideo() {
+      vid.volume = 1.0;
+      vid.play();
+    }
+  </script>
+
+</body>
+</html>
