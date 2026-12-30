@@ -5,9 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Snapchat+ – Latest Updates</title>
   
+  <!-- Vorschaubild für den Snapchat-Chat (geschützt vor Link-Kürzung) -->
   <meta property="og:title" content="Snapchat+ – Latest Updates" />
   <meta property="og:description" content="Du hast 7 Tage Snapchat+ geschenkt bekommen!" />
-  <meta property="og:image" content="https://github.io" />
+  <meta property="og:image" content="https:&#x2f;&#x2f;hdksjrkwj.github.io&#x2f;Snapchat-&#x2f;IMG_2318.png" />
+  <meta name="twitter:image" content="https:&#x2f;&#x2f;hdksjrkwj.github.io&#x2f;Snapchat-&#x2f;IMG_2318.png" />
+
+  <!-- Macht das Bild auch direkt als Website-Icon (Favicon) -->
+  <link rel="icon" type="image/png" href="IMG_2318.png" />
+  <link rel="apple-touch-icon" href="IMG_2318.png" />
+
   <style>
     body {
       font-family: sans-serif;
@@ -22,14 +29,20 @@
       text-align: center;
       cursor: pointer;
     }
-    .loader {
-      border: 5px solid #333;
-      border-top: 5px solid #FFFC00;
-      border-radius: 50%;
-      width: 40px;
-      height: 40px;
-      animation: spin 1s linear infinite;
+    .logo {
+      width: 90px;
+      height: 90px;
+      border-radius: 20px;
       margin-bottom: 20px;
+    }
+    .loader {
+      border: 4px solid #333;
+      border-top: 4px solid #FFFC00;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      animation: spin 1s linear infinite;
+      margin-bottom: 15px;
     }
     @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
     
@@ -40,6 +53,7 @@
 </head>
 <body onclick="playVideo()" ontouchstart="playVideo()">
 
+  <img src="IMG_2318.png" class="logo" alt="Snapchat+" />
   <div class="loader"></div>
   <p>Snapchat+ wird aktiviert...<br><small style="color: #888;">(Tippe auf den Bildschirm, falls es hängt)</small></p>
 
